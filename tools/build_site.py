@@ -32,15 +32,26 @@ SECTOR_UI_ES = {
     'audit_h3': 'Auditoría Operativa Inicial para {plural}',
     'audit_tail': 'Te entregamos un mapa claro de qué automatizar y en qué orden. El informe es tuyo, decidas lo que decidas.',
     'audit_btn': 'Solicitar auditoría',
+    'blocks_eyebrow': 'BLOQUES DE AUTOMATIZACIÓN',
+    'blocks_h2': 'Tres problemas habituales.<br>Un bloque para cada uno.',
+    'blocks_intro': 'Cada bloque resuelve un solo problema, en 2 o 3 semanas, con las herramientas que ya usas. Antes de empezar lo ajustamos a tu empresa y te damos el precio cerrado por escrito.',
+    'block': 'BLOQUE',
+    'incl': 'INCLUYE',
+    'excl': 'NO INCLUYE',
+    'weeks': '2-3 semanas',
+    'training': 'Formación incluida',
+    'fit_b': 'Lo ajustamos a tu empresa en la Revisión exprés gratuita.',
+    'fit_p': 'En 20 minutos vemos si alguno de estos bloques encaja contigo o qué habría que cambiar.',
+
     'ba_before_alt': 'Antes: salón y cocina de un piso antiguo, separados por un tabique, con muebles oscuros, azulejo de época y poca luz.',
     'ba_after_alt': 'Después: el mismo piso reformado, con cocina abierta al salón, isla, tarima de madera y luz cálida.',
     'ba_before': 'ANTES', 'ba_after': 'DESPUÉS', 'ba_aria': 'Comparar el antes y el después',
     'ba_caption': 'Desliza para comparar. Imagen de ejemplo generada por ordenador.',
 }
 # Revisión exprés (PR #76): rótulo, título, texto y botón; mismo bloque que en la portada
-REVIEW_ES = ['PARA EMPEZAR · SIN COSTE', 'Revisión exprés · 20 minutos',
+REVIEW_ES = ['PARA EMPEZAR', 'Revisión exprés gratuita · 20 minutos',
              'Nos cuentas cómo trabajáis y te señalamos una o dos fugas concretas de tiempo o de clientes. Sin coste y sin compromiso. Si vemos que merece la pena ir a fondo, te proponemos la auditoría.',
-             'Pedir revisión exprés']
+             'Pedir revisión exprés gratuita']
 CONTROL_ES = [('Documentado', 'Cada flujo explicado en lenguaje claro.'), ('A nombre de tu empresa', 'Cuentas, herramientas y datos son tuyos.'),
               ('Auditable', 'Puedes ver qué ha hecho cada automatización y cuándo.'), ('Sin dependencia', 'Si dejamos de trabajar juntos, todo sigue siendo tuyo.')]
 
@@ -157,6 +168,16 @@ def sector_pages(lang, S, UI, CONTROL, pre, close, dialog, head0, sw_for, alt_fo
                        '<script>document.querySelectorAll(".ba-frame input").forEach(function(i){var f=i.parentNode;function u(){var v=+i.value;f.style.setProperty("--pos",v+"%%");f.classList.toggle("ba-solo-antes",v>=85);f.classList.toggle("ba-solo-despues",v<=15)}i.addEventListener("input",u);u()});</script></section>'
                        ) % (fe['eyebrow'], fe['h2'], fe['p'], ''.join('<li>%s</li>' % i for i in fe['items']), pre, UI['ba_before_alt'], pre, UI['ba_after_alt'],
                             UI['ba_before'], UI['ba_after'], UI['ba_aria'], UI['ba_caption'])
+        blocks = ''
+        if s.get('blocks'):
+            li = lambda xs: ''.join('<li>%s</li>' % x for x in xs)
+            cards = ''.join('<article class="block"><small>%s · %s</small><h3>%s</h3><p class="block-pain">%s</p>'
+                            '<div><p class="block-lbl">%s</p><ul>%s</ul></div><div class="block-no"><p class="block-lbl">%s</p><ul>%s</ul></div>'
+                            '<p class="block-meta"><b>%s</b><span>%s</span></p></article>'
+                            % (UI['block'], k, h, p, UI['incl'], li(inc), UI['excl'], li(exc), UI['weeks'], UI['training'])
+                            for k, h, p, inc, exc in s['blocks'])
+            blocks = ('<section class="sector-blocks"><p class="eyebrow dark">%s</p><h2>%s</h2><p class="blocks-intro">%s</p><div class="block-grid">%s</div>'
+                      '<p class="blocks-fit"><b>%s</b> %s</p></section>\n') % (UI['blocks_eyebrow'], UI['blocks_h2'], UI['blocks_intro'], cards, UI['fit_b'], UI['fit_p'])
         if fini:
             talk_a = '<a class="header-contact" href="#auditoria" data-contact-open aria-haspopup="dialog" aria-controls="panel-contacto">'
             cta_a = '<a class="gold-link" href="#auditoria" data-contact-open aria-haspopup="dialog" aria-controls="panel-contacto">'
@@ -175,7 +196,7 @@ def sector_pages(lang, S, UI, CONTROL, pre, close, dialog, head0, sw_for, alt_fo
                 '<script>if("scrollRestoration" in history)history.scrollRestoration="manual";if(!location.hash)window.scrollTo(0,0);</script><main id="contenido">\n'
                 f'<section class="sector-hero"><p class="crumb"><a href="{home}#sectores">{UI["crumb"]}</a> · {s["name"].upper()}</p><h1>{s["h1"]}</h1><p class="lead">{s["lead"]}</p>{cta_a}{s["cta"]} <span aria-hidden="true">→</span></a></section>\n'
                 f'<section class="pains"><p class="eyebrow dark">{UI["pains_eyebrow"]}</p><h2>{s["h2"]}</h2><div class="pain-grid">{pains}</div></section>\n'
-                f'{feature}<section class="sector-flowsec"><p class="eyebrow">{UI["flow_eyebrow"]}</p><h2>{UI["flow_h2"]}</h2><p class="note">{UI["flow_note"]}</p><ul class="sector-flow">{flow}</ul></section>\n'
+                f'{feature}<section class="sector-flowsec"><p class="eyebrow">{UI["flow_eyebrow"]}</p><h2>{UI["flow_h2"]}</h2><p class="note">{UI["flow_note"]}</p><ul class="sector-flow">{flow}</ul></section>\n{blocks}'
                 f'<section class="sector-audit" id="auditoria"><p class="eyebrow dark">{UI["control_eyebrow"]}</p><div class="process-control sector-control">'
                 + ''.join('<article><h3>%s</h3><p>%s</p></article>' % c for c in CONTROL) +
                 f'</div><div class="review-offer"><div><p class="eyebrow dark">{L["review"][0]}</p><h3>{L["review"][1]}</h3><p>{L["review"][2]}</p></div>'

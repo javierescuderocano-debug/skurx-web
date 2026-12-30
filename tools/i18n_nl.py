@@ -134,10 +134,10 @@ HOME = {
     'Automatizamos lo que le roba tiempo a tu empresa.': 'Wij automatiseren wat je bedrijf tijd kost.',
     'Cuéntanos tu caso': 'Vertel ons over je situatie',
     'Cómo trabajamos': 'Hoe we werken',
-    'PARA EMPEZAR · SIN COSTE': 'OM TE BEGINNEN · KOSTELOOS',
-    'Revisión exprés · 20 minutos': 'Quickscan · 20 minuten',
+    'PARA EMPEZAR': 'OM TE BEGINNEN',
+    'Revisión exprés gratuita · 20 minutos': 'Gratis quickscan · 20 minuten',
     'Nos cuentas cómo trabajáis y te señalamos una o dos fugas concretas de tiempo o de clientes. Sin coste y sin compromiso. Si vemos que merece la pena ir a fondo, te proponemos la auditoría.': 'Je vertelt ons hoe jullie werken en wij wijzen je op één of twee concrete plekken waar tijd of klanten weglekken. Kosteloos en vrijblijvend. Zien we dat het de moeite waard is om verder te gaan, dan stellen we de audit voor.',
-    'Pedir revisión exprés': 'Quickscan aanvragen',
+    'Pedir revisión exprés gratuita': 'Gratis quickscan aanvragen',
     'PARA IR A FONDO': 'OM DIEPER TE GAAN',
 }
 
@@ -213,6 +213,16 @@ SECTOR_UI = {
     'ba_before': 'VOOR', 'ba_after': 'NA',
     'ba_aria': 'Vergelijk voor en na',
     'ba_caption': 'Schuif om te vergelijken. Computergegenereerde voorbeeldafbeelding.',
+    'blocks_eyebrow': 'AUTOMATISERINGSBLOKKEN',
+    'blocks_h2': 'Drie veelvoorkomende problemen.<br>Eén blok voor elk.',
+    'blocks_intro': 'Elk blok lost één probleem op, in 2 tot 3 weken, met de tools die je al gebruikt. Voordat we beginnen, stemmen we het af op je bedrijf en krijg je de vaste prijs op papier.',
+    'block': 'BLOK',
+    'incl': 'INBEGREPEN',
+    'excl': 'NIET INBEGREPEN',
+    'weeks': '2-3 weken',
+    'training': 'Training inbegrepen',
+    'fit_b': 'We stemmen het af op je bedrijf in de gratis quickscan.',
+    'fit_p': 'In 20 minuten zien we of een van deze blokken bij je past of wat er anders moet.',
 }
 
 # ---------------------------------------------------------------- Ilustración de la portada

@@ -134,10 +134,10 @@ HOME = {
     'Automatizamos lo que le roba tiempo a tu empresa.': 'Nous automatisons ce qui fait perdre du temps à votre entreprise.',
     'Cuéntanos tu caso': 'Parlez-nous de votre cas',
     'Cómo trabajamos': 'Notre méthode',
-    'PARA EMPEZAR · SIN COSTE': 'POUR COMMENCER · SANS FRAIS',
-    'Revisión exprés · 20 minutos': 'Bilan express · 20 minutes',
+    'PARA EMPEZAR': 'POUR COMMENCER',
+    'Revisión exprés gratuita · 20 minutos': 'Bilan express gratuit · 20 minutes',
     'Nos cuentas cómo trabajáis y te señalamos una o dos fugas concretas de tiempo o de clientes. Sin coste y sin compromiso. Si vemos que merece la pena ir a fondo, te proponemos la auditoría.': 'Vous nous expliquez comment vous travaillez et nous vous signalons une ou deux fuites concrètes de temps ou de clients. Sans frais et sans engagement. Si nous voyons qu’il vaut la peine d’aller plus loin, nous vous proposons l’audit.',
-    'Pedir revisión exprés': 'Demander un bilan express',
+    'Pedir revisión exprés gratuita': 'Demander un bilan express gratuit',
     'PARA IR A FONDO': 'POUR APPROFONDIR',
 }
 
@@ -213,6 +213,16 @@ SECTOR_UI = {
     'ba_before': 'AVANT', 'ba_after': 'APRÈS',
     'ba_aria': 'Comparer avant et après',
     'ba_caption': 'Faites glisser pour comparer. Image d\'exemple générée par ordinateur.',
+    'blocks_eyebrow': "BLOCS D'AUTOMATISATION",
+    'blocks_h2': 'Trois problèmes courants.<br>Un bloc pour chacun.',
+    'blocks_intro': "Chaque bloc résout un seul problème, en 2 ou 3 semaines, avec les outils que vous utilisez déjà. Avant de commencer, nous l'adaptons à votre entreprise et vous donnons un prix ferme par écrit.",
+    'block': 'BLOC',
+    'incl': 'COMPREND',
+    'excl': 'NE COMPREND PAS',
+    'weeks': '2-3 semaines',
+    'training': 'Formation incluse',
+    'fit_b': 'Nous l’adaptons à votre entreprise lors du bilan express gratuit.',
+    'fit_p': 'En 20 minutes, nous voyons si l’un de ces blocs vous convient ou ce qu’il faudrait changer.',
 }
 
 # ---------------------------------------------------------------- Ilustración de la portada
