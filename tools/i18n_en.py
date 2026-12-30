@@ -134,10 +134,10 @@ HOME = {
     'Automatizamos lo que le roba tiempo a tu empresa.': 'We automate what’s eating up your company’s time.',
     'Cuéntanos tu caso': 'Tell us about your case',
     'Cómo trabajamos': 'How we work',
-    'PARA EMPEZAR · SIN COSTE': 'TO START · FREE OF CHARGE',
-    'Revisión exprés · 20 minutos': 'Express review · 20 minutes',
+    'PARA EMPEZAR': 'TO START',
+    'Revisión exprés gratuita · 20 minutos': 'Free express review · 20 minutes',
     'Nos cuentas cómo trabajáis y te señalamos una o dos fugas concretas de tiempo o de clientes. Sin coste y sin compromiso. Si vemos que merece la pena ir a fondo, te proponemos la auditoría.': 'You tell us how you work and we point out one or two specific places where you’re losing time or clients. Free of charge and with no commitment. If we see it’s worth going deeper, we’ll suggest the audit.',
-    'Pedir revisión exprés': 'Request an express review',
+    'Pedir revisión exprés gratuita': 'Request a free express review',
     'PARA IR A FONDO': 'TO GO DEEPER',
 }
 
@@ -213,6 +213,16 @@ SECTOR_UI = {
     'ba_before': 'BEFORE', 'ba_after': 'AFTER',
     'ba_aria': 'Compare before and after',
     'ba_caption': 'Slide to compare. Computer-generated example image.',
+    'blocks_eyebrow': 'AUTOMATION BLOCKS',
+    'blocks_h2': 'Three common problems.<br>One block for each.',
+    'blocks_intro': 'Each block solves a single problem, in 2 or 3 weeks, with the tools you already use. Before we start, we tailor it to your business and give you a fixed price in writing.',
+    'block': 'BLOCK',
+    'incl': 'INCLUDES',
+    'excl': 'DOES NOT INCLUDE',
+    'weeks': '2-3 weeks',
+    'training': 'Training included',
+    'fit_b': 'We tailor it to your business in the free express review.',
+    'fit_p': 'In 20 minutes we see whether one of these blocks fits you or what would need to change.',
 }
 
 # ---------------------------------------------------------------- Ilustración de la portada

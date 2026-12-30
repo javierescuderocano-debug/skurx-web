@@ -134,10 +134,10 @@ HOME = {
     'Automatizamos lo que le roba tiempo a tu empresa.': 'Automatitzem el que li roba temps a la teva empresa.',
     'Cuéntanos tu caso': 'Explica’ns el teu cas',
     'Cómo trabajamos': 'Com treballem',
-    'PARA EMPEZAR · SIN COSTE': 'PER COMENÇAR · SENSE COST',
-    'Revisión exprés · 20 minutos': 'Revisió exprés · 20 minuts',
+    'PARA EMPEZAR': 'PER COMENÇAR',
+    'Revisión exprés gratuita · 20 minutos': 'Revisió exprés gratuïta · 20 minuts',
     'Nos cuentas cómo trabajáis y te señalamos una o dos fugas concretas de tiempo o de clientes. Sin coste y sin compromiso. Si vemos que merece la pena ir a fondo, te proponemos la auditoría.': 'Ens expliques com treballeu i t’assenyalem una o dues fuites concretes de temps o de clients. Sense cost i sense compromís. Si veiem que val la pena anar a fons, et proposem l’auditoria.',
-    'Pedir revisión exprés': 'Demanar revisió exprés',
+    'Pedir revisión exprés gratuita': 'Demanar revisió exprés gratuïta',
     'PARA IR A FONDO': 'PER ANAR A FONS',
 }
 
@@ -213,6 +213,16 @@ SECTOR_UI = {
     'ba_before': 'ABANS', 'ba_after': 'DESPRÉS',
     'ba_aria': "Compara l'abans i el després",
     'ba_caption': "Llisca per comparar. Imatge d'exemple generada per ordinador.",
+    'blocks_eyebrow': "BLOCS D'AUTOMATITZACIÓ",
+    'blocks_h2': 'Tres problemes habituals.<br>Un bloc per a cadascun.',
+    'blocks_intro': "Cada bloc resol un sol problema, en 2 o 3 setmanes, amb les eines que ja fas servir. Abans de començar l'ajustem a la teva empresa i et donem el preu tancat per escrit.",
+    'block': 'BLOC',
+    'incl': 'INCLOU',
+    'excl': 'NO INCLOU',
+    'weeks': '2-3 setmanes',
+    'training': 'Formació inclosa',
+    'fit_b': "L'ajustem a la teva empresa a la revisió exprés gratuïta.",
+    'fit_p': "En 20 minuts veiem si algun d'aquests blocs encaixa amb tu o què caldria canviar.",
 }
 
 # ---------------------------------------------------------------- Il·lustració de la portada
